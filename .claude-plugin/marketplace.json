@@ -6,7 +6,7 @@
     {
       "name": "ai-visibility",
       "description": "Get your brand into AI answers: articulate, align, activate, track, audit.",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "author": {"name": "MrB2Beast", "url": "https://mrb2beast.com/tools/ai-visibility"},
       "source": "./",
       "category": "marketing",

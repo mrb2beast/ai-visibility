@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.1 (2026-11-27)
+
+- Crawler check: Anthropic's official IP list (ClaudeBot, Claude-SearchBot, Claude-User) is now used.
+- README: the relation to the Flow Agency framework is stated exactly (their fourth stage is Author, tracking is in their appendix).
+
 ## 0.1.0 (2026-11-27)
 
 First release.

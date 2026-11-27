@@ -25,8 +25,10 @@ Then open your site's repository in Claude Code and run `/ai-visibility:audit`.
 
 ## Commands
 
-The four stages follow the [AI Visibility Framework by Flow Agency](https://www.flow-agency.com/blog/ai-visibility-framework/).
-Their article is the inspiration. The checks, scripts and wording here are my own.
+The inspiration is the [AI Visibility Framework by Flow Agency](https://www.flow-agency.com/blog/ai-visibility-framework/).
+Articulate, Align and Activate are three of its four stages. Their fourth, Author (original research, talks, podcasts), is
+work a tool cannot do for you, so it is not a command here. Prompt tracking sits in their appendix and is its own command
+here. The checks, scripts and wording are my own.
 
 | Command | What it does |
 |---|---|
@@ -39,7 +41,7 @@ Their article is the inspiration. The checks, scripts and wording here are my ow
 ## What it adds to the framework
 
 1. **Fake AI crawler detection.** Anyone can call themselves GPTBot. `align --log access.log` checks every request
-   against the official IP lists of OpenAI, Perplexity, Google, Microsoft and Apple, with reverse DNS as a fallback,
+   against the official IP lists of OpenAI, Anthropic, Perplexity, Google, Microsoft and Apple, with reverse DNS as a fallback,
    and counts fakes. Fakes usually go for `/.env` and admin paths. Logs with anonymised IPs are reported as
    unverifiable instead of guessed.
 2. **Prompt set built for you.** `aiv.py prompts` reads your sitemap and an optional Search Console queries export
@@ -126,7 +128,7 @@ python3 scripts/aiv.py compare
 - LLM answers change from run to run. One run is a sample, the trend over months is the signal.
 - OpenAI, Gemini and Anthropic answers over the API are not the same as the consumer apps. DataForSEO gets closer for
   ChatGPT and Gemini.
-- Anthropic, Meta and Common Crawl publish no IP lists, so their crawlers show up as unverifiable.
+- Meta, Common Crawl and some smaller operators publish no IP lists, so their crawlers show up as unverifiable unless reverse DNS settles it.
 - Google says Search does not use llms.txt. The check treats it as a cheap bonus, not a fix.
 
 ## Tests

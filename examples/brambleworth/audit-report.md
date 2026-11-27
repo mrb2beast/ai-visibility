@@ -59,7 +59,7 @@ In 18 answers from 3 LLMs, Brambleworth is named 9 times and its site is cited 3
 | Perplexity Sonar (API, web search) | 6 | 2 | 3.0 | 1 | 3.2 |
 | Gemini (API, Google Search grounding) | 6 | 3 | 3.0 | 1 | 3.2 |
 
-Most named brands: Papertrail (18), Inkwell (18), Brambleworth (9)
+Most named brands: Inkwell (18), Papertrail (18), Brambleworth (9)
 
 ## Mentions 2026-10-04 vs 2026-11-04
 

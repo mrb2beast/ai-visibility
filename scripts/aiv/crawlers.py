@@ -29,9 +29,9 @@ BOTS = [
     ("OpenAI", "OAI-SearchBot", "search index", ["openai-searchbot"], []),
     ("OpenAI", "ChatGPT-User", "fetch for a user", ["openai-chatgpt-user"], []),
     ("OpenAI", "GPTBot", "training", ["openai-gptbot"], []),
-    ("Anthropic", "Claude-SearchBot", "search index", [], []),
-    ("Anthropic", "Claude-User", "fetch for a user", [], []),
-    ("Anthropic", "ClaudeBot", "training", [], []),
+    ("Anthropic", "Claude-SearchBot", "search index", ["anthropic"], []),
+    ("Anthropic", "Claude-User", "fetch for a user", ["anthropic"], []),
+    ("Anthropic", "ClaudeBot", "training", ["anthropic"], []),
     ("Perplexity", "Perplexity-User", "fetch for a user", ["perplexity-user"], []),
     ("Perplexity", "PerplexityBot", "search index", ["perplexitybot"], []),
     ("Google", "Google-CloudVertexBot", "Vertex AI", ["google-special"], ["google.com", "googlebot.com"]),
@@ -57,6 +57,7 @@ LISTS = {
     "google-special": "https://developers.google.com/static/search/apis/ipranges/special-crawlers.json",
     "bingbot": "https://www.bing.com/toolbox/bingbot.json",
     "applebot": "https://search.developer.apple.com/applebot.json",
+    "anthropic": "https://claude.com/crawling/bots.json",
 }
 PROBE = re.compile(r"(^|/)\.(env|git|aws|ssh)|\.(env|ya?ml|toml|tfstate|sql|bak|ini|htpasswd)$|wp-(admin|login)|"
                    r"phpinfo|credentials|secret|actuator|/cgi-bin/|xmlrpc", re.I)

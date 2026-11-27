@@ -7,7 +7,7 @@
 | OpenAI | OAI-SearchBot | search index | 2 | 1 | 2 | 0 | 0 | 0 | official list |
 | OpenAI | GPTBot | training | 1 | 1 | 0 | 1 | 0 | 1 | official list |
 | Google | Googlebot | search and AI Overviews | 1 | 1 | 1 | 0 | 0 | 0 | official list |
-| Anthropic | ClaudeBot | training | 1 | 1 | 0 | 0 | 1 | 0 | none published |
+| Anthropic | ClaudeBot | training | 1 | 1 | 0 | 0 | 1 | 0 | official list |
 
 Probes = requests for .env files, keys or admin paths. Real crawlers rarely do this.
 
