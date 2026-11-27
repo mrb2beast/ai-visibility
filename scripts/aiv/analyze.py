@@ -177,4 +177,4 @@ def summary(rows: list, engines: list) -> dict:
             brands[b] += 1
     return {"answers": len(rows), "mentioned": sum(r["mentioned"] for r in rows),
             "own_cited": sum(r["own_cited"] for r in rows), "own_retrieved": sum(r["own_retrieved"] for r in rows),
-            "by_engine": by, "by_kind": kinds, "top_brands": brands.most_common(20)}
+            "by_engine": by, "by_kind": kinds, "top_brands": sorted(brands.items(), key=lambda x: (-x[1], x[0]))[:20]}
