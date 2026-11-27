@@ -1,0 +1,5 @@
+{"status_code": 20000, "_cost": 0.004, "result": [{"markdown": "Brambleworth and Inkwell are both fine.",
+ "sources": [{"url": "https://listsite.example/best-note-apps", "title": "Best note apps"}],
+ "items": [{"sources": [{"url": "https://brambleworth.example/pricing", "title": "Pricing"}]}],
+ "brand_entities": [{"title": "Inkwell"}, {"title": "Quillstack"}],
+ "search_results": [{"url": "https://listsite.example/best-note-apps", "title": "Best note apps"}]}]}

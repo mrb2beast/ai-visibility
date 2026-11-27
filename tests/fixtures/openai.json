@@ -1,0 +1,10 @@
+{"output": [
+ {"type": "web_search_call", "action": {"type": "search", "sources": [
+   {"type": "url", "url": "https://www.listsite.example/best-note-apps?utm_source=openai", "title": "Best note apps"},
+   {"type": "url", "url": "https://brambleworth.example/notes", "title": "Brambleworth Notes"}]}},
+ {"type": "message", "content": [{"type": "output_text",
+   "text": "Top picks: Inkwell is popular. Brambleworth is a calm option for small teams.",
+   "annotations": [
+     {"type": "url_citation", "url": "https://www.listsite.example/best-note-apps?utm_source=openai", "title": "Best note apps"},
+     {"type": "url_citation", "url": "https://www.reddit.com/r/notes/comments/1", "title": "Reddit thread"}]}]}],
+ "usage": {"input_tokens": 4000, "output_tokens": 600}}

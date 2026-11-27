@@ -1,0 +1,5 @@
+{"content": [
+  {"type": "server_tool_use", "name": "web_search"},
+  {"type": "web_search_tool_result", "content": [{"type": "web_search_result", "url": "https://news.example/notes", "title": "Notes news"}]},
+  {"type": "text", "text": "Inkwell is the common pick.", "citations": [{"type": "web_search_result_location", "url": "https://news.example/notes", "title": "Notes news"}]}],
+ "usage": {"input_tokens": 1000, "output_tokens": 200, "server_tool_use": {"web_search_requests": 1}}}

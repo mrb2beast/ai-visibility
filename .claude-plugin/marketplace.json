@@ -1,0 +1,16 @@
+{
+  "name": "ai-visibility",
+  "owner": {"name": "MrB2Beast", "url": "https://github.com/mrb2beast"},
+  "metadata": {"description": "Claude Code tools by MrB2Beast. One new tool every month."},
+  "plugins": [
+    {
+      "name": "ai-visibility",
+      "description": "Get your brand into AI answers: articulate, align, activate, track, audit.",
+      "version": "0.1.0",
+      "author": {"name": "MrB2Beast", "url": "https://mrb2beast.com/tools/ai-visibility"},
+      "source": "./",
+      "category": "marketing",
+      "homepage": "https://mrb2beast.com/tools/ai-visibility"
+    }
+  ]
+}

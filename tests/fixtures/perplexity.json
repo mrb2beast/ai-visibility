@@ -1,0 +1,5 @@
+{"choices": [{"message": {"content": "Inkwell [1] leads, followed by Papertrail [2]."}}],
+ "citations": ["https://guides.example/notes-for-teams", "https://inkwell.example/"],
+ "search_results": [{"title": "Notes for teams", "url": "https://guides.example/notes-for-teams"},
+                    {"title": "Inkwell", "url": "https://inkwell.example/"}],
+ "usage": {"cost": {"total_cost": 0.0061}}}

@@ -1,0 +1,10 @@
+{
+  "name": "ai-visibility",
+  "version": "0.1.0",
+  "description": "Get your brand into ChatGPT, Perplexity, Gemini and Claude answers: positioning, robots.txt and llms.txt checks, fake AI crawler detection, prompt tracking with a cost cap, outreach drafts and a monthly comparison.",
+  "author": {"name": "MrB2Beast", "url": "https://mrb2beast.com/tools/ai-visibility"},
+  "homepage": "https://mrb2beast.com/tools/ai-visibility",
+  "repository": "https://github.com/mrb2beast/ai-visibility",
+  "license": "MIT",
+  "keywords": ["ai-visibility", "geo", "aeo", "llm-seo", "ai-search", "chatgpt", "perplexity", "gemini", "llms-txt", "robots-txt", "seo"]
+}

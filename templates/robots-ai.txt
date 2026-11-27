@@ -1,0 +1,28 @@
+# AI crawlers, explicit rules. Search and user-fetch bots decide whether you can be cited: keep them allowed.
+# Training bots are your call. This template allows everything; change Allow to Disallow where you disagree.
+
+# Search and fetch for a user
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: Googlebot
+User-agent: bingbot
+User-agent: Applebot
+Allow: /
+
+# Training
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: CCBot
+User-agent: meta-externalagent
+Allow: /
+
+User-agent: *
+Allow: /
+
+Sitemap: https://example.com/sitemap.xml

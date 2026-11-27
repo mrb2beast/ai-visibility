@@ -1,0 +1,2 @@
+{"ts": 1795000000, "status": 200, "request": {"client_ip": "52.230.152.10", "host": "brambleworth.example", "uri": "/llms.txt", "headers": {"User-Agent": ["OAI-SearchBot/1.3"]}}}
+{"ts": 1795000001, "status": 200, "request": {"client_ip": "10.0.0.1", "host": "other.example", "uri": "/", "headers": {"User-Agent": ["GPTBot/1.2"]}}}

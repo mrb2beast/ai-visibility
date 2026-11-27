@@ -1,0 +1,8 @@
+{"candidates": [{"content": {"parts": [{"text": "Consider Papertrail or brambleworth for this."}]},
+  "groundingMetadata": {"webSearchQueries": ["best notes app teams"],
+   "groundingChunks": [
+     {"web": {"uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AAA", "title": "guides.example"}},
+     {"web": {"uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/BBB", "title": "brambleworth.example"}}],
+   "groundingSupports": [{"groundingChunkIndices": [0]}]}}],
+ "_resolved": {"https://vertexaisearch.cloud.google.com/grounding-api-redirect/AAA": "https://guides.example/notes-for-teams"},
+ "usageMetadata": {"promptTokenCount": 100, "candidatesTokenCount": 200}}

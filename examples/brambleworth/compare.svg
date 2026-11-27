@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" font-family="Inter, Helvetica, Arial, sans-serif">
+<rect width="1200" height="675" fill="#F6F4EE"/>
+<text x="110" y="92" font-size="44" font-weight="800" fill="#121212">AI mentions of Brambleworth</text>
+<text x="110" y="136" font-size="24" fill="#6B6862">2026-10-04 vs 2026-11-04, same prompts, 18 answers</text>
+<rect x="110" y="160" width="22" height="22" fill="#C9C5BB"/><text x="142" y="179" font-size="20" fill="#6B6862">before</text>
+<rect x="240" y="160" width="22" height="22" fill="#7A45F0"/><text x="272" y="179" font-size="20" fill="#6B6862">now</text>
+<line x1="90" y1="520" x2="1120" y2="520" stroke="#121212" stroke-width="2"/>
+<rect x="202" y="370" width="70" height="150" fill="#C9C5BB"/>
+<text x="237" y="360" font-size="26" font-weight="700" text-anchor="middle" fill="#121212">2</text>
+<rect x="284" y="220" width="70" height="300" fill="#7A45F0"/>
+<text x="319" y="210" font-size="26" font-weight="700" text-anchor="middle" fill="#121212">4</text>
+<text x="278" y="560" font-size="26" font-weight="700" text-anchor="middle" fill="#121212">ChatGPT</text>
+<text x="278" y="594" font-size="22" text-anchor="middle"><tspan fill="#7A45F0">+3 won</tspan><tspan fill="#6B6862">  </tspan><tspan fill="#C2412D">-1 lost</tspan></text>
+<rect x="539" y="520" width="70" height="0" fill="#C9C5BB"/>
+<text x="574" y="510" font-size="26" font-weight="700" text-anchor="middle" fill="#121212">0</text>
+<rect x="621" y="370" width="70" height="150" fill="#7A45F0"/>
+<text x="656" y="360" font-size="26" font-weight="700" text-anchor="middle" fill="#121212">2</text>
+<text x="615" y="560" font-size="26" font-weight="700" text-anchor="middle" fill="#121212">Perplexity</text>
+<text x="615" y="594" font-size="22" text-anchor="middle"><tspan fill="#7A45F0">+2 won</tspan><tspan fill="#6B6862">  </tspan><tspan fill="#C2412D">0 lost</tspan></text>
+<rect x="876" y="445" width="70" height="75" fill="#C9C5BB"/>
+<text x="911" y="435" font-size="26" font-weight="700" text-anchor="middle" fill="#121212">1</text>
+<rect x="958" y="295" width="70" height="225" fill="#7A45F0"/>
+<text x="993" y="285" font-size="26" font-weight="700" text-anchor="middle" fill="#121212">3</text>
+<text x="952" y="560" font-size="26" font-weight="700" text-anchor="middle" fill="#121212">Gemini</text>
+<text x="952" y="594" font-size="22" text-anchor="middle"><tspan fill="#7A45F0">+3 won</tspan><tspan fill="#6B6862">  </tspan><tspan fill="#C2412D">-1 lost</tspan></text>
+<text x="1120" y="651" font-size="18" text-anchor="end" fill="#6B6862">Made with ai-visibility by MrB2Beast, github.com/mrb2beast/ai-visibility</text>
+</svg>

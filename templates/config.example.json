@@ -1,0 +1,22 @@
+{
+ "brand": {"name": "Your Brand", "variants": ["~your brand"]},
+ "own_domains": ["yourbrand.com"],
+ "site_url": "https://yourbrand.com",
+ "sitemap_url": "https://yourbrand.com/sitemap.xml",
+ "about_url": "https://yourbrand.com/about",
+ "audience": "a founder of a small software company",
+ "market": {"country": "US", "language": "en"},
+ "engines": ["openai", "perplexity", "gemini"],
+ "provider": "own_keys",
+ "providers": {},
+ "models": {"openai": "gpt-5-mini", "perplexity": "sonar", "gemini": "gemini-2.5-flash", "anthropic": "claude-haiku-4-5"},
+ "budget": {"max_usd_per_run": 2.0, "max_usd_per_month": 5.0},
+ "prices_usd_per_query": {},
+ "competitors": {"Example Rival": {"variants": ["Example Rival", "~examplerival.com"]}},
+ "competitor_domains": {"examplerival.com": "Example Rival"},
+ "vendor_domains": [],
+ "official_domains": [],
+ "category_overrides": {},
+ "relationships": {},
+ "report": {"credit_line": true, "badge_snippet": true}
+}
